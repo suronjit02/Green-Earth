@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Earth</title>
+
+    <!-- favicon -->
+    <link rel="icon" href="./assets/fabicon.svg">
+
+    <!-- css link -->
+    <link rel="stylesheet" href="./CSS/style.css">
+
+    <!-- font-awesome cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- tailwind and daisyUI cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+
+<body class="inter-font bg-green-50">
+
+    <!-- header section -->
+    <header id="head">
+
+        <!-- navigation menu -->
+        <nav>
+            <div class="navbar bg-base-100 bg-[#15803D] text-white px-10">
+                <div class="navbar-start">
+                    <h1 class=" text-xl font-bold"><a href="">Green Earth</a></h1>
+
+                    <div class="dropdown ">
+                        <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M4 6h16M4 12h8m-8 6h16" />
+                            </svg>
+                        </div>
+                        <ul tabindex="0"
+                            class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow text-black font-bold">
+                            <li><a>About</a></li>
+                            <li>
+                                <a>Gallery</a>
+                            </li>
+                            <li><a>Plant a Tree</a></li>
+                        </ul>
+                    </div>
+
+
+                </div>
+
+
+
+                <div class="navbar-center hidden lg:flex">
+                    <ul class="menu menu-horizontal px-1">
+                        <li><a>About</a></li>
+                        <li>
+                            <a>Gallery</a>
+                        </li>
+                        <li><a>Plant a Tree</a></li>
+                    </ul>
+                </div>
+                <div class="navbar-end">
+                    <button class="btn btn-active btn-warning rounded-4xl text-[#15803D] bg-[#FACC15] ">Plant a
+                        Tree</button>
+                </div>
+            </div>
+
+        </nav>
+
+        <!-- banner section -->
+        <section class="bg-[#CFF0DC] flex justify-center items-center ">
+
+            <img class="h-[22rem] hidden sm:block" src="./assets/hero-leaf1.png" alt="">
+
+            <div class="text-center py-5 px-4 sm:px-0">
+                <h1 class="text-[#1F2937] text-[2rem] sm:text-[2.6rem] font-bold">Plant a Tree, Grow a Future</h1>
+
+                <p class=" text-[#1F2937] text-[14px] sm:text-[1rem] mb-7 mt-1">Join our mission to plant 1 million
+                    trees
+                    and make the
+                    Earth
+                    greener for future
+                    generations.</p>
+
+                <button class="btn btn-active btn-warning rounded-4xl text-[#15803D] bg-[#FACC15] ">Get
+                    Involved</button>
+
+            </div>
+
+            <img class="h-[22rem] hidden sm:block" src="./assets/hero-leaf2.png" alt="">
+
+        </section>
+
+    </header>
+
+    <!-- main section -->
+    <main class="tracking-wide">
+
+        <!-- trees section -->
+        <section class="my-20 sm:mx-15 mx-5">
+
+            <h2 class="text-center text-[1.5rem] font-semibold text-[#1F2937] mb-10">Choose Your Trees</h2>
+
+            <!-- three div -->
+            <div class="flex sm:flex-row flex-col justify-center sm:items-start gap-4 text-center ">
+
+                <!-- categories list div -->
+                <div class="flex-1 sm:text-left text-[1rem] font-semibold text-[#1F2937]">
+                    <h2 class="mb-3">Categories</h2>
+
+                    <!-- categories div  -->
+                    <div id="categories-container" class="flex gap-3 flex-col items-center">
+
+                    </div>
+                </div>
+
+
+                <!-- card div -->
+                <div id="card-div" class="flex-3 grid sm:grid-cols-3 grid-cols-1 gap-4">
+
+                </div>
+
+
+                <!-- cart div -->
+                <div
+                    class="flex-1 text-left text-[1rem] font-semibold text-[#1F2937] bg-white rounded-sm sm:min-h-[700px] min-h-[70px]">
+                    <h2 class="ml-4 mt-2">Your Cart</h2>
+                    <div id="cartHistory">
+
+
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+
+
+        <!-- campaign about section-->
+        <section class="text-center my-10 sm:my-30 sm:mx-[200px]">
+            <h2 class="text-[2rem] font-bold text-[#1F2937] mb-12">About the Campaign</h2>
+
+            <div class="flex flex-col sm:flex-row justify-center  items-center gap-10">
+
+                <img class="h-[300px] sm:h-[500px]" src="./assets/about.png" alt="">
+                <div class="sm:text-left px-6 text-[1rem] text-[#1F2937]">
+                    <p>Green Earth is a global tree plantation initiative dedicated to fighting climate change. Since
+                        our
+                        start, we’ve planted
+                        over 500,000 trees worldwide. By joining our campaign, you help restore forests, create habitats
+                        for
+                        wildlife, and
+                        combat global warming.
+                    </p>
+                    <ul class=" sm:list-disc list-inside pl-2 mt-5">
+                        <li>Restoration of natural habitats</li>
+                        <li>Improvement of air quality</li>
+                        <li>Support for local communities</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- impact section -->
+        <section class="text-center bg-[#CFF0DC] py-10 sm:py-20 px-5 sm:px-10">
+            <h2 class="text-[2rem] text-[#1F2937] font-bold mb-6">Our Impact</h2>
+
+            <div class="text-[#15803D] flex flex-col sm:flex-row justify-center items-center gap-5">
+
+                <div class="card bg-white w-full max-w-96 shadow-md hover:shadow-2xl">
+                    <div class="card-body items-center text-center">
+                        <h2 class="card-title text-[2rem] font-semibold">500k+</h2>
+                        <p class="text-[#1F2937]">Trees Planted</p>
+                    </div>
+                </div>
+                <div class="card bg-white w-full max-w-96 shadow-md hover:shadow-2xl">
+                    <div class="card-body items-center text-center">
+                        <h2 class="card-title text-[2rem] font-semibold">120+</h2>
+                        <p class="text-[#1F2937]">Communities Involved</p>
+                    </div>
+                </div>
+                <div class="card bg-white w-full max-w-96 shadow-md hover:shadow-2xl">
+                    <div class="card-body items-center text-center">
+                        <h2 class="card-title text-[2rem] font-semibold">30+</h2>
+                        <p class="text-[#1F2937]">Countries Reached</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- donate section -->
+        <section class="text-center bg-[#166534] py-10 sm:py-20 px-5 sm:px-10">
+
+            <h2 class="text-[2rem] text-white font-semibold mb-6">Plant a Tree Today</h2>
+
+
+            <fieldset class="fieldset bg-[#15803D] rounded-box max-w-[650px] p-10 mx-auto">
+
+                <input type="text" class="input w-full" placeholder="Your Name" />
+                <input type="email" class="input w-full my-1" placeholder="Your Email Address" />
+
+                <!-- dropdown -->
+                <div class="dropdown dropdown-center w-full">
+                    <div tabindex="0" role="button" class="btn  w-full flex justify-between"><span>Number of
+                            Tree</span> <i class="fa-solid fa-caret-down"></i></div>
+                    <ul tabindex="0"
+                        class="dropdown-content menu bg-base-100 rounded-box z-1 p-2 shadow-sm w-full font-semibold text-[#1F2937]">
+                        <li><a>1 Tree - $5</a></li>
+                        <li><a>5 Tree - $25</a></li>
+                        <li><a>10 Tree - $50</a></li>
+                    </ul>
+                </div>
+
+                <button class="btn btn-active btn-warning rounded-4xl text-[#15803D] bg-[#FACC15]  mt-3">Donate
+                    Now</button>
+            </fieldset>
+
+        </section>
+
+    </main>
+
+    <!-- modal -->
+    <dialog id="plant-modal" class="w-120 p-5 rounded-lg mx-auto my-auto">
+        <div id="modal-content" class=""></div>
+        <form method="dialog" class="flex justify-end"><button
+                class="mt-4 bg-slate-200 rounded-2xl px-4 py-1 outline-none hover:shadow-md shadow-sm">Close</button>
+        </form>
+    </dialog>
+
+    <!-- loading spinner -->
+    <div id="spinner" class="fixed top-0 left-0 w-full h-full flex justify-center items-center bg-white/50 z-50">
+        <span class="loading loading-dots loading-lg"></span>
+    </div>
+
+    <!-- footer section -->
+    <footer
+        class="h-16 text-center flex justify-center items-center bg-[#14532D] text-white px-4 text-[12px] sm:text-[1rem] tracking-wide">
+
+        <p>© 2025 Green Earth. All Rights Reserved.</p>
+
+    </footer>
+
+
+    <script src="./JavaScript/script.js"></script>
+</body>
+
+</html>
